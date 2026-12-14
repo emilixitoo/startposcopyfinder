@@ -2,55 +2,68 @@
     "levels": {
         "10565740": {
             "spID": 153694628,
-            "suggestedBy": "Emilixito"
+            "suggestedBy": "Emilixito",
+            "oLevelName": "Bloodbath"
         },
         "26681070": {
             "spID": 153697358,
-            "suggestedBy": "Benikkk"
+            "suggestedBy": "Benikkk",
+            "oLevelName": "Sonic Wave"
         },
         "6939821": {
             "spID": 153703178,
-            "suggestedBy": "Fieed"
+            "suggestedBy": "Fieed",
+            "oLevelName": "Jawbreaker"
         },
         "4284013": {
             "spID": 153730911,
-            "suggestedBy": "Fieed"
+            "suggestedBy": "Fieed",
+            "oLevelName": "Nine Circles"
         },
         "3979721": {
             "spID": 153731781,
-            "suggestedBy": "Fieed"
+            "suggestedBy": "Fieed",
+            "oLevelName": "Cataclysm"
         },
         "61079355": {
             "spID": 153737904,
-            "suggestedBy": "Benikkk"
+            "suggestedBy": "Benikkk",
+            "oLevelName": "Acu"
         },
         "18834999": {
             "spID": 153782349,
-            "suggestedBy": "TelexGD"
+            "suggestedBy": "TelexGD",
+            "oLevelName": "VeritY"
         },
         "9145341": {
             "spID": 153787108,
-            "suggestedBy": "TelexGD"
+            "suggestedBy": "TelexGD",
+            "oLevelName": "8o"
         },
         "11402965": {
             "spID": 153773697,
-            "suggestedBy": "TelexGD"
+            "suggestedBy": "TelexGD",
+            "oLevelName": "Forest Temple"
         },
         "2374518": {
             "spID": 153780876,
-            "suggestedBy": "Fieed"
+            "suggestedBy": "Fieed",
+            "oLevelName": "Red World"
         },
         "4192768": {
             "spID": 153832129,
-            "suggestedBy": "TelexGD"
+            "suggestedBy": "TelexGD",
+            "oLevelName": "Ditched Machine"
         },
         "4957691": {
             "spID": 153840395,
-            "suggestedBy": "TelexGD"
+            "suggestedBy": "TelexGD",
+            "oLevelName": "Windy Landscape"
         },
         "89437280": {
             "spID": 153882732,
-            "suggestedBy": "TelexGD"
+            "suggestedBy": "TelexGD",
+            "oLevelName": "stand in the snow"
         }
     }
 }
