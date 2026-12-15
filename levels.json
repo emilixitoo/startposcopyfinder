@@ -1,5 +1,30 @@
 {
     "levels": {
+        "3332936": {
+            "spID": 154038030,
+            "suggestedBy": "StartPositioner",
+            "oLevelName": "Insomnia"
+        },
+        "20321297": {
+            "spID": 154038036,
+            "suggestedBy": "StartPositioner",
+            "oLevelName": "Heartbeat"
+        },
+        "22183448": {
+            "spID": 154036542,
+            "suggestedBy": "sliimeyy",
+            "oLevelName": "WcropoliX"
+        },
+        "38235367": {
+            "spID": 154035845,
+            "suggestedBy": "sliimeyy",
+            "oLevelName": "Quantum Processing"
+        },
+        "47620786": {
+            "spID": 154034969,
+            "suggestedBy": "sliimeyy",
+            "oLevelName": "CraZy II"
+        },
         "63087691": {
             "spID": 154032308,
             "suggestedBy": "ScrambledZ",
