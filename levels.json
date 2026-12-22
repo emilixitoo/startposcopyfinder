@@ -1,5 +1,30 @@
 {
     "levels": {
+        "55520": {
+            "spID": 154330024,
+            "suggestedBy": "KetchuppT",
+            "oLevelName": "THE LIGHTNING ROAD"
+        },
+        "135271643": {
+            "spID": 149664463,
+            "suggestedBy": "Cryciel",
+            "oLevelName": "Necron"
+        },
+        "30380566": {
+            "spID": 154306143,
+            "suggestedBy": "Crabguy1324",
+            "oLevelName": "Bausha Vortex"
+        },
+        "79997992": {
+            "spID": 154306411,
+            "suggestedBy": "h6e",
+            "oLevelName": "Shardscapes"
+        },
+        "88203501": {
+            "spID": 147932208,
+            "suggestedBy": "Blxsm",
+            "oLevelName": "UNKNOWN"
+        },
         "62912799": {
             "spID": 154300484,
             "suggestedBy": "Benikkk",
@@ -23,7 +48,7 @@
         "52113279": {
             "spID": 141972662,
             "suggestedBy": "Lyaten",
-            "oLevelName": "Removed Submission"
+            "oLevelName": "Removed Submission "
         },
         "86018142": {
             "spID": 142965020,
@@ -43,7 +68,7 @@
         "8660411": {
             "spID": 154260058,
             "suggestedBy": "StartPositioner",
-            "oLevelName": "Death Moon"
+            "oLevelName": "Death Moon "
         },
         "89886591": {
             "spID": 154260061,
@@ -58,7 +83,7 @@
         "61348317": {
             "spID": 154252617,
             "suggestedBy": "ayden123kitten",
-            "oLevelName": "What is it"
+            "oLevelName": "What is it "
         },
         "153345346": {
             "spID": 154148263,
@@ -143,7 +168,7 @@
         "27690100": {
             "spID": 154037528,
             "suggestedBy": "sliimeyy",
-            "oLevelName": "Slaughterhouse"
+            "oLevelName": "Slaughterhouse "
         },
         "123141568": {
             "spID": 154036736,
@@ -208,7 +233,7 @@
         "94401747": {
             "spID": 154009828,
             "suggestedBy": "ScrambledZ",
-            "oLevelName": "Charred Bricks"
+            "oLevelName": "Charred bricks"
         },
         "113550212": {
             "spID": 154008939,
