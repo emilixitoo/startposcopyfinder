@@ -1,5 +1,30 @@
 {
     "levels": {
+        "10229235": {
+            "spID": 154473649,
+            "suggestedBy": "Crabguy1324",
+            "oLevelName": "Ultimate Demon Mix"
+        },
+        "7054561": {
+            "spID": 154471167,
+            "suggestedBy": "Crabguy1324",
+            "oLevelName": "Poltergeist"
+        },
+        "52374843": {
+            "spID": 154462938,
+            "suggestedBy": "ImKoing",
+            "oLevelName": "Zodiac"
+        },
+        "123617195": {
+            "spID": 130549460,
+            "suggestedBy": "TheVariety1",
+            "oLevelName": "ALLOY"
+        },
+        "34085027": {
+            "spID": 87175350,
+            "suggestedBy": "ecoa",
+            "oLevelName": "B"
+        },
         "5904109": {
             "spID": 154368040,
             "suggestedBy": "Milooow",
@@ -284,11 +309,6 @@
             "spID": 154002346,
             "suggestedBy": "Benikkk",
             "oLevelName": "Acropolis"
-        },
-        "34085027": {
-            "spID": 153998442,
-            "suggestedBy": "Fieed",
-            "oLevelName": "B"
         },
         "101478916": {
             "spID": 153998080,
