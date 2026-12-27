@@ -1,5 +1,75 @@
 {
     "levels": {
+        "6508283": {
+            "spID": 154693012,
+            "suggestedBy": "dumbx2",
+            "oLevelName": "ReTraY"
+        },
+        "59899374": {
+            "spID": 154655374,
+            "suggestedBy": "RaidenV21",
+            "oLevelName": "Prismatic Haze"
+        },
+        "34918883": {
+            "spID": 154649216,
+            "suggestedBy": "PotatoAttacking",
+            "oLevelName": "Ghost Temple"
+        },
+        "60197839": {
+            "spID": 154638468,
+            "suggestedBy": "PotatoAttacking",
+            "oLevelName": "Precipitance"
+        },
+        "40945673": {
+            "spID": 154612046,
+            "suggestedBy": "KetchuppT",
+            "oLevelName": "CraZy"
+        },
+        "1817230": {
+            "spID": 154597169,
+            "suggestedBy": "Nando7GD",
+            "oLevelName": "SlopeStep"
+        },
+        "13519": {
+            "spID": 154574943,
+            "suggestedBy": "LibboGD",
+            "oLevelName": "The Nightmare"
+        },
+        "3543219": {
+            "spID": 154555169,
+            "suggestedBy": "StartingCentral",
+            "oLevelName": "Speed Racer"
+        },
+        "4706930": {
+            "spID": 154507958,
+            "suggestedBy": "StartingCentral",
+            "oLevelName": "Supersonic"
+        },
+        "133078108": {
+            "spID": 133078909,
+            "suggestedBy": "Hugh234",
+            "oLevelName": "Hypnotic Tide"
+        },
+        "142226805": {
+            "spID": 142250915,
+            "suggestedBy": "TuffBlud2048",
+            "oLevelName": "Selinofoto"
+        },
+        "83902039": {
+            "spID": 124780735,
+            "suggestedBy": "JonahCraft7",
+            "oLevelName": "Wxyz"
+        },
+        "149992717": {
+            "spID": 154452299,
+            "suggestedBy": "Milooow",
+            "oLevelName": "GRIEF"
+        },
+        "4125776": {
+            "spID": 153560587,
+            "suggestedBy": "vVoltageGMD",
+            "oLevelName": "Silent clubstep"
+        },
         "10229235": {
             "spID": 154473649,
             "suggestedBy": "Crabguy1324",
@@ -179,11 +249,6 @@
             "spID": 154074216,
             "suggestedBy": "KetchuppT",
             "oLevelName": "Stereo Extremeness"
-        },
-        "4125776": {
-            "spID": 154073935,
-            "suggestedBy": "Benikkk",
-            "oLevelName": "Silent clubstep"
         },
         "153036840": {
             "spID": 154073183,
