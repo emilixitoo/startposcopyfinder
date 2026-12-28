@@ -1,5 +1,40 @@
 {
     "levels": {
+        "111751101": {
+            "spID": 139846002,
+            "suggestedBy": "Lyaten",
+            "oLevelName": "Ghoul"
+        },
+        "90057148": {
+            "spID": 140717731,
+            "suggestedBy": "Lyaten",
+            "oLevelName": "Terminal Rampancy"
+        },
+        "58252259": {
+            "spID": 149267944,
+            "suggestedBy": "Lyaten",
+            "oLevelName": "Ethereal Artifice"
+        },
+        "93271158": {
+            "spID": 149484844,
+            "suggestedBy": "Lyaten",
+            "oLevelName": "Cosmic Cluster II"
+        },
+        "42584142": {
+            "spID": 154739300,
+            "suggestedBy": "BroRansom",
+            "oLevelName": "Bloodlust"
+        },
+        "94412187": {
+            "spID": 154735490,
+            "suggestedBy": "Pepsiforreal",
+            "oLevelName": "Spearmint"
+        },
+        "5232805": {
+            "spID": 154717213,
+            "suggestedBy": "PotatoAttacking",
+            "oLevelName": "Death Note"
+        },
         "65213344": {
             "spID": 154711044,
             "suggestedBy": "Nando7GD",
