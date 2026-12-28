@@ -1,5 +1,35 @@
 {
     "levels": {
+        "58811846": {
+            "spID": 128949418,
+            "suggestedBy": "Lyaten",
+            "oLevelName": "Astral Divinity"
+        },
+        "72082021": {
+            "spID": 129013968,
+            "suggestedBy": "Lyaten",
+            "oLevelName": "Pandemonium"
+        },
+        "17711004": {
+            "spID": 134324604,
+            "suggestedBy": "Lyaten",
+            "oLevelName": "Conical Depression"
+        },
+        "62557486": {
+            "spID": 134399710,
+            "suggestedBy": "Lyaten",
+            "oLevelName": "Yuh"
+        },
+        "110791899": {
+            "spID": 136995757,
+            "suggestedBy": "Lyaten",
+            "oLevelName": "X84"
+        },
+        "123730441": {
+            "spID": 140768801,
+            "suggestedBy": "Lyaten",
+            "oLevelName": "Apotheosis"
+        },
         "111751101": {
             "spID": 139846002,
             "suggestedBy": "Lyaten",
