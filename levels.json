@@ -93,7 +93,15 @@
         "60708767": {
             "spID": 154531878,
             "suggestedBy": "jorden3",
-            "oLevelName": "Misty Mountains"
+            "oLevelName": "Misty Mountains",
+            "alts": [
+                {
+                    "spID": 154532448,
+                    "suggestedBy": "jorden3",
+                    "type": "lv",
+                    "description": "ULDM"
+                }
+            ]
         },
         "130811305": {
             "spID": 154706896,
@@ -193,7 +201,15 @@
         "4125776": {
             "spID": 153560587,
             "suggestedBy": "vVoltageGMD",
-            "oLevelName": "Silent clubstep"
+            "oLevelName": "Silent clubstep",
+            "alts": [
+                {
+                    "spID": 154073935,
+                    "suggestedBy": "Benikkk",
+                    "type": "sp",
+                    "description": ""
+                }
+            ]
         },
         "10229235": {
             "spID": 154473649,
@@ -218,7 +234,21 @@
         "34085027": {
             "spID": 87175350,
             "suggestedBy": "ecoa",
-            "oLevelName": "B"
+            "oLevelName": "B",
+            "alts": [
+                {
+                    "spID": 153998442,
+                    "suggestedBy": "Fieed",
+                    "type": "sp",
+                    "description": ""
+                },
+                {
+                    "spID": 154001121,
+                    "suggestedBy": "Chaserray79",
+                    "type": "sp",
+                    "description": ""
+                }
+            ]
         },
         "5904109": {
             "spID": 154368040,
@@ -273,7 +303,15 @@
         "62912799": {
             "spID": 154300484,
             "suggestedBy": "Benikkk",
-            "oLevelName": "Ashley Wave Trials"
+            "oLevelName": "Ashley Wave Trials",
+            "alts": [
+                {
+                    "spID": 154300499,
+                    "suggestedBy": "Benikkk",
+                    "type": "lv",
+                    "description": "Disable Pink Girl"
+                }
+            ]
         },
         "103411024": {
             "spID": 154270658,
@@ -303,7 +341,15 @@
         "7116121": {
             "spID": 154260068,
             "suggestedBy": "StartPositioner",
-            "oLevelName": "Problematic"
+            "oLevelName": "Problematic",
+            "alts": [
+                {
+                    "spID": 154269748,
+                    "suggestedBy": "Dashcreator69",
+                    "type": "sp",
+                    "description": ""
+                }
+            ]
         },
         "80433444": {
             "spID": 154260052,
@@ -568,7 +614,15 @@
         "9145341": {
             "spID": 153787108,
             "suggestedBy": "TelexGD",
-            "oLevelName": "8o"
+            "oLevelName": "8o",
+            "alts": [
+                {
+                    "spID": 153043512,
+                    "suggestedBy": "santiUSA",
+                    "type": "sp",
+                    "description": ""
+                }
+            ]
         },
         "18834999": {
             "spID": 153782349,
@@ -598,7 +652,15 @@
         "26681070": {
             "spID": 153697358,
             "suggestedBy": "Benikkk",
-            "oLevelName": "Sonic Wave"
+            "oLevelName": "Sonic Wave",
+            "alts": [
+                {
+                    "spID": 154085288,
+                    "suggestedBy": "darknesspoiu67",
+                    "type": "sp",
+                    "description": ""
+                }
+            ]
         },
         "10565740": {
             "spID": 153694628,
