@@ -1,5 +1,63 @@
 {
     "levels": {
+        "4545425": {
+            "spID": 154913107,
+            "suggestedBy": "ToastFG",
+            "oLevelName": "Stalemate"
+        },
+        "130183035": {
+            "spID": 154910660,
+            "suggestedBy": "KetchuppT",
+            "oLevelName": "Goober Rage Stage"
+        },
+        "10972106": {
+            "spID": 154877116,
+            "suggestedBy": "Noisette1445",
+            "oLevelName": "Solar Circles"
+        },
+        "84766628": {
+            "spID": 154909556,
+            "suggestedBy": "darknesspoiu67",
+            "oLevelName": "Cat Planet"
+        },
+        "186646": {
+            "spID": 154877874,
+            "suggestedBy": "Noisette1445",
+            "oLevelName": "Crescendo"
+        },
+        "58825144": {
+            "spID": 154872047,
+            "suggestedBy": "darknesspoiu67",
+            "oLevelName": "xo",
+            "alts": [
+                {
+                    "spID": 154800241,
+                    "suggestedBy": "npktofy",
+                    "type": "sp",
+                    "description": ""
+                }
+            ]
+        },
+        "65765662": {
+            "spID": 154867663,
+            "suggestedBy": "Noisette1445",
+            "oLevelName": "iS"
+        },
+        "9864147": {
+            "spID": 154860919,
+            "suggestedBy": "Noisette1445",
+            "oLevelName": "Space Circles"
+        },
+        "152765701": {
+            "spID": 154838787,
+            "suggestedBy": "LordShepirothOne",
+            "oLevelName": "Thermodynamix"
+        },
+        "72240540": {
+            "spID": 116454364,
+            "suggestedBy": "k1rbygub",
+            "oLevelName": "Super Mario Wave"
+        },
         "76962930": {
             "spID": 154812144,
             "suggestedBy": "Chesssee",
